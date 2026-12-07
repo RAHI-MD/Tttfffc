@@ -1,0 +1,23 @@
+{
+  "name": "rahi-music-md-bot",
+  "version": "1.0.0",
+  "description": "♚『ʀᴀʜɪ ᴍᴜsɪᴄ ᴍᴅ ʙᴏᴛ』♚ — Premium Telegram music + server control bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["telegram", "bot", "music", "pterodactyl", "tgcalls"],
+  "author": "Rahi (@Rahi_106)",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.7.7",
+    "tgcallsjs": "^1.0.14",
+    "telegram": "^2.22.2",
+    "input": "^1.0.1",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
